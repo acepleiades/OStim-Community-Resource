@@ -1,6 +1,7 @@
 {
    "actionActors":[
-      "tongueout"
+      "tongueout",
+      "tonguepose"
    ],
    "female":{
       "expression":{

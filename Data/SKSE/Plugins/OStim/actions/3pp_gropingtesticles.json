@@ -1,51 +1,54 @@
 {
-	"actor":{
+	"actor": {
 		"info": "the one with the hands",
-		"stimulation":0.1,
-		"maxStimulation":50,
+		"stimulation": 0.1,
+		"maxStimulation": 50,
 		"moan": false,
-		"talk":true,
-		"requirements":[
+		"talk": true,
+		"requirements": [
 			"hand"
 		],
-		"strippingSlots":[
+		"strippingSlots": [
 			33
 		],
-		"faction":{
+		"faction": {
 			"info": "OStimGropingTesticlesActorFaction",
 			"mod": "OStim.esp",
 			"formid": "0xE6E"
 		}
 	},
-	"target":{
+	"target": {
 		"info": "the one with the penis",
-		"stimulation":0.4,
-		"maxStimulation":50,
-		"fullStrip":true,
-		"moan":true,
-		"talk":true,
-		"requirements":[
+		"stimulation": 0.4,
+		"maxStimulation": 50,
+		"fullStrip": true,
+		"moan": true,
+		"talk": true,
+		"requirements": [
 			"testicles"
 		],
-		"strippingSlots":[
+		"strippingSlots": [
 			32,
 			49,
 			52,
 			53,
 			54
 		],
-		"faction":{
+		"faction": {
 			"info": "OStimGropingTesticlesTargetFaction",
 			"mod": "OStim.esp",
 			"formid": "0xE6F"
+		},
+		"toySlot": "scrotum"
+	},
+	"performer": {
+		"floats": {
+			"stamina": 0.5
 		}
 	},
-	"performer":{
-		"floats":{
-			"stamina":0.5
-		}
-	},
-	"tags":[
+	"tags": [
+		"groping",
+		"holding",
 		"sexual"
 	]
 }

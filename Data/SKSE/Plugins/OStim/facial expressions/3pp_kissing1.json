@@ -1,9 +1,11 @@
 {
 	"actionActors": [
-		"3pp_kissing"
+		"3pp_kissing",
+		"3pp_kissing_breathing"
 	],
 	"actionTargets": [
-		"kissing"
+		"3pp_kissing",
+		"3pp_kissing_breathing"
 	],
 	"events":[
 		"kiss"

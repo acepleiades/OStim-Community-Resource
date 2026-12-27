@@ -1,6 +1,6 @@
 {
     "name": "OCR_FM_Court",
-    "modPack": "OStim Community Resource",
+    "modpack": "OStim Community Resource",
     "length": 5.7,
     "destination": "OCR_FM_BasicIdle",
     "navigations": [],

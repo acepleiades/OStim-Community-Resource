@@ -1,40 +1,42 @@
 {
-	"actor":{
+	"actor": {
 		"info": "the one with the hands",
-		"stimulation":0.1,
-		"maxStimulation":50,
+		"stimulation": 0.1,
+		"maxStimulation": 50,
 		"moan": true,
 		"talk": true,
-		"requirements":[
+		"requirements": [
 			"hand"
 		],
-		"strippingSlots":[
+		"strippingSlots": [
 			33
 		],
-		"faction":{
+		"faction": {
 			"info": "OStimGropingButtActorFaction",
 			"mod": "OStim.esp",
 			"formid": "0xE6C"
 		}
 	},
-	"target":{
+	"target": {
 		"info": "the one with the butt",
-		"stimulation":0.1,
-		"maxStimulation":50,
+		"stimulation": 0.1,
+		"maxStimulation": 50,
 		"moan": false,
 		"talk": true,
-		"faction":{
+		"faction": {
 			"info": "OStimGropingButtTargetFaction",
 			"mod": "OStim.esp",
 			"formid": "0xE6D"
 		}
 	},
-	"performer":{
-		"floats":{
-			"stamina":0.5
+	"performer": {
+		"floats": {
+			"stamina": 0.5
 		}
 	},
-	"tags":[
+	"tags": [
+		"groping",
+		"holding",
 		"sensual"
 	]
 }

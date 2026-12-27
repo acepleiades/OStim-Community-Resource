@@ -1,71 +1,123 @@
 {
-	"aliases":[],
-	"actor":{
-		"stimulation":0.1,
-		"maxStimulation":50,
-		"moan":false,
-		"expressionOverride":"tongue",
-		"requirements":[
+	"actor": {
+		"info": "the one with the mouth",
+		"stimulation": 0.1,
+		"maxStimulation": 50,
+		"moan": false,
+		"muffled": false,
+		"expressionOverride": "tongue",
+		"requirements": [
 			"mouth"
 		],
-		"strippingSlots":[
+		"strippingSlots": [
 			30,
 			31,
 			44,
 			55
 		],
-		"faction":[
-			{
-				"info": "OStimLickingPenisActorFaction",
-				"mod": "OStim.esp",
-				"formid": "0xE79"
-			},
-			{
-				"info": "OStimAnyOralActorFaction",
-				"mod": "OStim.esp",
-				"formid": "0xEA7"
-			}
-		],
-		"stringLists":{
-			"cum":[
+		"faction": {
+			"info": "OStimLickingPenisActorFaction",
+			"mod": "OStim.esp",
+			"formid": "0xE79"
+		},
+		"statFaction": {
+			"info": "OStatPenileLickingActorFaction",
+			"mod": "OStim.esp",
+			"formid": "0xF6D"
+		},
+		"playerStatFaction": {
+			"info": "OStatPenileLickingWithPlayerActorFaction",
+			"mod": "OStim.esp",
+			"formid": "0xFF0"
+		},
+		"partnerClimaxStatFaction": {
+			"info": "OStatPenileLickingActorPartnerClimaxFaction",
+			"mod": "OStim.esp",
+			"formid": "0x986"
+		},
+		"playerPartnerClimaxStatFaction": {
+			"info": "OStatPenileLickingWithPlayerActorPartnerClimaxFaction",
+			"mod": "OStim.esp",
+			"formid": "0x987"
+		},
+		"playerStatList": {
+			"info": "OStatPenileLickingWithPlayerActorList",
+			"mod": "OStim.esp",
+			"formid": "0x98A"
+		},
+		"playerPartnerClimaxStatList": {
+			"info": "OStatPenileLickingWithPlayerActorPartnerClimaxList",
+			"mod": "OStim.esp",
+			"formid": "0x98B"
+		},
+		"stringLists": {
+			"cum": [
 				"mouth"
 			]
 		}
 	},
-	"target":{
-		"stimulation":1.4,
-		"fullStrip":true,
-		"moan":true,
-		"talk":true,
-		"requirements":[
+	"target": {
+		"info": "the one with the penis",
+		"stimulation": 1.4,
+		"fullStrip": true,
+		"moan": true,
+		"talk": true,
+		"requirements": [
 			"penis"
 		],
-		"strippingSlots":[
+		"strippingSlots": [
 			32,
 			49,
 			52,
 			53
 		],
-		"faction":[
-			{
-				"info": "OStimLickingPenisTargetFaction",
-				"mod": "OStim.esp",
-				"formid": "0xE7A"
-			},
-			{
-				"info": "OStimAnyOralTargetFaction",
-				"mod": "OStim.esp",
-				"formid": "0xEA8"
-			}
-		]
+		"faction": {
+			"info": "OStimLickingPenisTargetFaction",
+			"mod": "OStim.esp",
+			"formid": "0xE7A"
+		},
+		"statFaction": {
+			"info": "OStatPenileLickingTargetFaction",
+			"mod": "OStim.esp",
+			"formid": "0xF6E"
+		},
+		"playerStatFaction": {
+			"info": "OStatPenileLickingWithPlayerTargetFaction",
+			"mod": "OStim.esp",
+			"formid": "0xFF1"
+		},
+		"climaxStatFaction": {
+			"info": "OStatPenileLickingTargetClimaxFaction",
+			"mod": "OStim.esp",
+			"formid": "0x988"
+		},
+		"playerClimaxStatFaction": {
+			"info": "OStatPenileLickingWithPlayerTargetClimaxFaction",
+			"mod": "OStim.esp",
+			"formid": "0x989"
+		},
+		"playerStatList": {
+			"info": "OStatPenileLickingWithPlayerTargetList",
+			"mod": "OStim.esp",
+			"formid": "0x98C"
+		},
+		"playerClimaxStatList": {
+			"info": "OStatPenileLickingWithPlayerTargetClimaxList",
+			"mod": "OStim.esp",
+			"formid": "0x98D"
+		},
+		"toySlot": "genital"
 	},
-	"performer":{
-		"floats":{
-			"stamina":0.5
+	"performer": {
+		"floats": {
+			"stamina": 0.5
 		}
 	},
-	"tags":[
+	"tags": [
+		"fellatio",
+		"licking",
 		"oral",
+		"penilestimulation",
 		"sexual"
 	]
 }

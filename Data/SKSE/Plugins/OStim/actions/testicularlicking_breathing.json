@@ -1,0 +1,117 @@
+{
+	"actor": {
+		"info": "the one with the mouth",
+		"stimulation": 0.1,
+		"maxStimulation": 50,
+		"moan": false,
+		"muffled": false,
+		"expressionOverride": "tongue",
+		"requirements": [
+			"mouth"
+		],
+		"strippingSlots": [
+			30,
+			31,
+			44,
+			55
+		],
+		"faction": {
+			"info": "OStimTesticularLickingActorFaction",
+			"mod": "OStim.esp",
+			"formid": "0xE7B"
+		},
+		"statFaction": {
+			"info": "OStatTesticularLickingActorFaction",
+			"mod": "OStim.esp",
+			"formid": "0xFF8"
+		},
+		"playerStatFaction": {
+			"info": "OStatTesticularLickingWithPlayerActorFaction",
+			"mod": "OStim.esp",
+			"formid": "0xFFA"
+		},
+		"partnerClimaxStatFaction": {
+			"info": "OStatTesticularLickingActorPartnerClimaxFaction",
+			"mod": "OStim.esp",
+			"formid": "0x996"
+		},
+		"playerPartnerClimaxStatFaction": {
+			"info": "OStatTesticularLickingWithPlayerActorPartnerClimaxFaction",
+			"mod": "OStim.esp",
+			"formid": "0x997"
+		},
+		"playerStatList": {
+			"info": "OStatTesticularLickingWithPlayerActorList",
+			"mod": "OStim.esp",
+			"formid": "0x99A"
+		},
+		"playerPartnerClimaxStatList": {
+			"info": "OStatTesticularLickingWithPlayerActorPartnerClimaxList",
+			"mod": "OStim.esp",
+			"formid": "0x99B"
+		}
+	},
+	"target": {
+		"info": "the one with the penis",
+		"stimulation": 0.4,
+		"fullStrip": true,
+		"moan": true,
+		"talk": true,
+		"requirements": [
+			"testicles"
+		],
+		"strippingSlots": [
+			32,
+			49,
+			52,
+			53,
+			54
+		],
+		"faction": {
+			"info": "OStimTesticularLickingTargetFaction",
+			"mod": "OStim.esp",
+			"formid": "0xE7C"
+		},
+		"statFaction": {
+			"info": "OStatTesticularLickingTargetFaction",
+			"mod": "OStim.esp",
+			"formid": "0xFF9"
+		},
+		"playerStatFaction": {
+			"info": "OStatTesticularLickingWithPlayerTargetFaction",
+			"mod": "OStim.esp",
+			"formid": "0xFFB"
+		},
+		"climaxStatFaction": {
+			"info": "OStatTesticularLickingTargetClimaxFaction",
+			"mod": "OStim.esp",
+			"formid": "0x998"
+		},
+		"playerClimaxStatFaction": {
+			"info": "OStatTesticularLickingWithPlayerTargetClimaxFaction",
+			"mod": "OStim.esp",
+			"formid": "0x999"
+		},
+		"playerStatList": {
+			"info": "OStatTesticularLickingWithPlayerTargetList",
+			"mod": "OStim.esp",
+			"formid": "0x99C"
+		},
+		"playerClimaxStatList": {
+			"info": "OStatTesticularLickingWithPlayerTargetClimaxList",
+			"mod": "OStim.esp",
+			"formid": "0x99D"
+		},
+		"toySlot": "scrotum"
+	},
+	"performer": {
+		"floats": {
+			"stamina": 0.5
+		}
+	},
+	"tags": [
+		"licking",
+		"oral",
+		"sexual"
+	]
+}

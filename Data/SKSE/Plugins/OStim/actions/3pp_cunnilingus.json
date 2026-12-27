@@ -1,74 +1,122 @@
 {
-	"info": "cunnilingus is without a tongue, if you want a tongue use lickingvagina",
-	"actor":{
+	"actor": {
 		"info": "the one with the mouth",
-		"stimulation":0.1,
-		"maxStimulation":50,
-		"moan":true,
-		"muffled":true,
-		"expressionOverride":"openmouth",
-		"requirements":[
+		"stimulation": 0.1,
+		"maxStimulation": 50,
+		"moan": true,
+		"muffled": true,
+		"expressionOverride": "openmouth",
+		"requirements": [
 			"mouth"
 		],
-		"strippingSlots":[
+		"strippingSlots": [
 			30,
 			31,
 			44,
 			55
 		],
-		"faction":[
-			{
-				"info": "OStimCunnilingusActorFaction",
-				"mod": "OStim.esp",
-				"formid": "0xE5B"
-			},
-			{
-				"info": "OStimAnyOralActorFaction",
-				"mod": "OStim.esp",
-				"formid": "0xEA7"
-			}
-		]
+		"faction": {
+			"info": "OStimVulvalEatingActorFaction",
+			"mod": "OStim.esp",
+			"formid": "0xF46"
+		},
+		"statFaction": {
+			"info": "OStatVulvalEatingActorFaction",
+			"mod": "OStim.esp",
+			"formid": "0xF49"
+		},
+		"playerStatFaction": {
+			"info": "OStatVulvalEatingWithPlayerActorFaction",
+			"mod": "OStim.esp",
+			"formid": "0xFD8"
+		},
+		"partnerClimaxStatFaction": {
+			"info": "OStatVulvalEatingActorPartnerClimaxFaction",
+			"mod": "OStim.esp",
+			"formid": "0x9BE"
+		},
+		"playerPartnerClimaxStatFaction": {
+			"info": "OStatVulvalEatingWithPlayerActorPartnerClimaxFaction",
+			"mod": "OStim.esp",
+			"formid": "0x9BF"
+		},
+		"playerStatList": {
+			"info": "OStatVulvalEatingWithPlayerActorList",
+			"mod": "OStim.esp",
+			"formid": "0x9C2"
+		},
+		"playerPartnerClimaxStatList": {
+			"info": "OStatVulvalEatingWithPlayerActorPartnerClimaxList",
+			"mod": "OStim.esp",
+			"formid": "0x9C3"
+		}
 	},
-	"target":{
+	"target": {
 		"info": "the one with the vulva",
-		"stimulation":1.4,
-		"fullStrip":true,
-		"moan":false,
-		"talk":true,
-		"requirements":[
+		"stimulation": 1.4,
+		"fullStrip": true,
+		"moan": false,
+		"talk": true,
+		"requirements": [
 			"vagina"
 		],
-		"strippingSlots":[
+		"strippingSlots": [
 			32,
 			49,
 			52,
 			53,
 			54
 		],
-		"faction":[
-			{
-				"info": "OStimCunnilingusTargetFaction",
-				"mod": "OStim.esp",
-				"formid": "0xE5C"
-			},
-			{
-				"info": "OStimAnyOralTargetFaction",
-				"mod": "OStim.esp",
-				"formid": "0xEA8"
-			}
-		]
-	},
-	"performer":{
-		"faction":{
-			"info": "OStimCunnilingusPerformerFaction",
+		"faction": {
+			"info": "OStimVulvalEatingTargetFaction",
 			"mod": "OStim.esp",
-			"formid": "0xE5D"
+			"formid": "0xF47"
 		},
-		"floats":{
-			"stamina":0.75
+		"statFaction": {
+			"info": "OStatVulvalEatingTargetFaction",
+			"mod": "OStim.esp",
+			"formid": "0xF4A"
+		},
+		"playerStatFaction": {
+			"info": "OStatVulvalEatingWithPlayerTargetFaction",
+			"mod": "OStim.esp",
+			"formid": "0xFD9"
+		},
+		"climaxStatFaction": {
+			"info": "OStatVulvalEatingSexTargetClimaxFaction",
+			"mod": "OStim.esp",
+			"formid": "0x9C0"
+		},
+		"playerClimaxStatFaction": {
+			"info": "OStatVulvalEatingWithPlayerTargetClimaxFaction",
+			"mod": "OStim.esp",
+			"formid": "0x9C1"
+		},
+		"playerStatList": {
+			"info": "OStatVulvalEatingWithPlayerTargetList",
+			"mod": "OStim.esp",
+			"formid": "0x9C4"
+		},
+		"playerClimaxStatList": {
+			"info": "OStatVulvalEatingWithPlayerTargetClimaxList",
+			"mod": "OStim.esp",
+			"formid": "0x9C5"
+		},
+		"toySlot": "genital"
+	},
+	"performer": {
+		"faction": {
+			"info": "OStimClitoralEatingPerformerFaction",
+			"mod": "OStim.esp",
+			"formid": "0xF48"
+		},
+		"floats": {
+			"stamina": 0.75
 		}
 	},
-	"tags":[
+	"tags": [
+		"vulvalstimulation",
+		"cunnilingus",
 		"oral",
 		"sexual"
 	]

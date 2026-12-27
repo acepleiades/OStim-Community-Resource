@@ -1,0 +1,14 @@
+{
+	"actor": {
+		"expressionOverride": "tongue",
+		"requirements": [
+			"mouth"
+		],
+		"strippingSlots": [
+			30,
+			31,
+			44,
+			55
+		]
+	}
+}

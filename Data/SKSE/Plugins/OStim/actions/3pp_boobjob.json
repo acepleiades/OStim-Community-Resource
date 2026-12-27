@@ -1,63 +1,125 @@
 {
-	"actor":{
+	"actor": {
 		"info": "the one with the boobs",
-		"stimulation":0.1,
-		"maxStimulation":50,
-		"fullStrip":true,
+		"stimulation": 0.1,
+		"maxStimulation": 50,
+		"fullStrip": true,
 		"moan": false,
-		"talk":true,
-		"requirements":[
+		"talk": true,
+		"requirements": [
 			"breast"
 		],
-		"strippingSlots":[
+		"strippingSlots": [
 			32,
 			46,
 			56
 		],
-		"faction":{
+		"faction": {
 			"info": "OStimBoobjobActorFaction",
 			"mod": "OStim.esp",
 			"formid": "0xE55"
 		},
-		"stringLists":{
-			"cum":[
+		"statFaction": {
+			"info": "OStatBoobjobActorFaction",
+			"mod": "OStim.esp",
+			"formid": "0xF52"
+		},
+		"playerStatFaction": {
+			"info": "OStatBoobjobWithPlayerActorFaction",
+			"mod": "OStim.esp",
+			"formid": "0xFD4"
+		},
+		"partnerClimaxStatFaction": {
+			"info": "OStatBoobjobActorPartnerClimaxFaction",
+			"mod": "OStim.esp",
+			"formid": "0x93E"
+		},
+		"playerPartnerClimaxStatFaction": {
+			"info": "OStatBoobjobWithPlayerActorPartnerClimaxFaction",
+			"mod": "OStim.esp",
+			"formid": "0x93F"
+		},
+		"playerStatList": {
+			"info": "OStatBoobjobWithPlayerActorList",
+			"mod": "OStim.esp",
+			"formid": "0x942"
+		},
+		"playerPartnerClimaxStatList": {
+			"info": "OStatBoobjobWithPlayerActorPartnerClimaxList",
+			"mod": "OStim.esp",
+			"formid": "0x943"
+		},
+		"stringLists": {
+			"cum": [
 				"chest"
 			]
 		}
 	},
-	"target":{
+	"target": {
 		"info": "the one with the penis",
-		"stimulation":0.8,
-		"fullStrip":true,
-		"moan":true,
-		"talk":true,
-		"requirements":[
+		"stimulation": 0.8,
+		"fullStrip": true,
+		"moan": true,
+		"talk": true,
+		"requirements": [
 			"penis"
 		],
-		"faction":{
+		"faction": {
 			"info": "OStimBoobjobTargetFaction",
 			"mod": "OStim.esp",
 			"formid": "0xE56"
 		},
-		"strippingSlots":[
+		"statFaction": {
+			"info": "OStatBoobjobTargetFaction",
+			"mod": "OStim.esp",
+			"formid": "0xF53"
+		},
+		"playerStatFaction": {
+			"info": "OStatBoobjobWithPlayerActorFaction",
+			"mod": "OStim.esp",
+			"formid": "0xFD5"
+		},
+		"climaxStatFaction": {
+			"info": "OStatBoobjobTargetClimaxFaction",
+			"mod": "OStim.esp",
+			"formid": "0x940"
+		},
+		"playerClimaxStatFaction": {
+			"info": "OStatBoobjobWithPlayerTargetClimaxFaction",
+			"mod": "OStim.esp",
+			"formid": "0x941"
+		},
+		"playerStatList": {
+			"info": "OStatBoobjobWithPlayerTargetList",
+			"mod": "OStim.esp",
+			"formid": "0x944"
+		},
+		"playerClimaxStatList": {
+			"info": "OStatBoobjobWithPlayerTargetClimaxList",
+			"mod": "OStim.esp",
+			"formid": "0x945"
+		},
+		"strippingSlots": [
 			32,
 			49,
 			52,
 			53,
 			54
-		]
+		],
+		"toySlot": "genital"
 	},
-	"performer":{
-		"faction":{
+	"performer": {
+		"faction": {
 			"info": "OStimBoobjobPerformerFaction",
 			"mod": "OStim.esp",
 			"formid": "0xE57"
 		},
-		"floats":{
-			"stamina":0.75
+		"floats": {
+			"stamina": 0.75
 		}
 	},
-	"tags":[
+	"tags": [
+		"penilestimulation",
 		"sexual"
 	]
 }

@@ -1,79 +1,129 @@
 {
-	"actor":{
+	"actor": {
 		"info": "the one with the mouth",
-		"stimulation":0.1,
-		"maxStimulation":75,
-		"moan":true,
-		"muffled":true,
-		"expressionOverride":"openmouth",
-		"requirements":[
+		"stimulation": 0.1,
+		"maxStimulation": 75,
+		"moan": true,
+		"muffled": true,
+		"expressionOverride": "openmouth",
+		"requirements": [
 			"mouth"
 		],
-		"strippingSlots":[
+		"strippingSlots": [
 			30,
 			31,
 			44,
 			55
 		],
-		"faction":[
-			{
-				"info": "OStimBlowjobActorFaction",
-				"mod": "OStim.esp",
-				"formid": "0xE52"
-			},
-			{
-				"info": "OStimAnyOralActorFaction",
-				"mod": "OStim.esp",
-				"formid": "0xEA7"
-			}
-		],
-		"stringLists":{
-			"cum":[
+		"faction": {
+			"info": "OStimBlowjobActorFaction",
+			"mod": "OStim.esp",
+			"formid": "0xE52"
+		},
+		"statFaction": {
+			"info": "OStatBlowjobActorFaction",
+			"mod": "OStim.esp",
+			"formid": "0xF50"
+		},
+		"playerStatFaction": {
+			"info": "OStatBlowjobWithPlayerActorFaction",
+			"mod": "OStim.esp",
+			"formid": "0xFD2"
+		},
+		"partnerClimaxStatFaction": {
+			"info": "OStatBlowjobActorPartnerClimaxFaction",
+			"mod": "OStim.esp",
+			"formid": "0x936"
+		},
+		"playerPartnerClimaxStatFaction": {
+			"info": "OStatBlowjobWithPlayerActorPartnerClimaxFaction",
+			"mod": "OStim.esp",
+			"formid": "0x937"
+		},
+		"playerStatList": {
+			"info": "OStatBlowjobWithPlayerActorList",
+			"mod": "OStim.esp",
+			"formid": "0x93A"
+		},
+		"playerPartnerClimaxStatList": {
+			"info": "OStatBlowjobWithPlayerActorPartnerClimaxList",
+			"mod": "OStim.esp",
+			"formid": "0x93B"
+		},
+		"stringLists": {
+			"cum": [
 				"mouth"
 			]
 		}
 	},
-	"target":{
+	"target": {
 		"info": "the one with the penis",
-		"stimulation":1.4,
-		"fullStrip":true,
-		"moan":true,
-		"talk":true,
-		"requirements":[
+		"stimulation": 1.4,
+		"fullStrip": true,
+		"moan": true,
+		"talk": true,
+		"requirements": [
 			"penis"
 		],
-		"strippingSlots":[
+		"strippingSlots": [
 			32,
 			49,
 			52,
 			53,
 			54
 		],
-		"faction":[
-			{
-				"info": "OStimBlowjobTargetFaction",
-				"mod": "OStim.esp",
-				"formid": "0xE53"
-			},
-			{
-				"info": "OStimAnyOralTargetFaction",
-				"mod": "OStim.esp",
-				"formid": "0xEA8"
-			}
-		]
+		"genitalAlignment": "mouth",
+		"faction": {
+			"info": "OStimBlowjobTargetFaction",
+			"mod": "OStim.esp",
+			"formid": "0xE53"
+		},
+		"statFaction": {
+			"info": "OStatBlowjobTargetFaction",
+			"mod": "OStim.esp",
+			"formid": "0xF51"
+		},
+		"playerStatFaction": {
+			"info": "OStatBlowjobWithPlayerTargetFaction",
+			"mod": "OStim.esp",
+			"formid": "0xFD3"
+		},
+		"climaxStatFaction": {
+			"info": "OStatBlowjobTargetClimaxFaction",
+			"mod": "OStim.esp",
+			"formid": "0x938"
+		},
+		"playerClimaxStatFaction": {
+			"info": "OStatBlowjobWithPlayerTargetClimaxFaction",
+			"mod": "OStim.esp",
+			"formid": "0x939"
+		},
+		"playerStatList": {
+			"info": "OStatBlowjobWithPlayerTargetList",
+			"mod": "OStim.esp",
+			"formid": "0x93C"
+		},
+		"playerClimaxStatList": {
+			"info": "OStatBlowjobWithPlayerTargetClimaxList",
+			"mod": "OStim.esp",
+			"formid": "0x93D"
+		},
+		"toySlot": "genital"
 	},
-	"performer":{
-		"faction":{
+	"performer": {
+		"faction": {
 			"info": "OStimBlowjobPerformerFaction",
 			"mod": "OStim.esp",
 			"formid": "0xE54"
 		},
-		"floats":{
-			"stamina":0.75
+		"floats": {
+			"stamina": 0.75
 		}
 	},
-	"tags":[
+	"tags": [
+		"fellatio",
 		"oral",
+		"penilestimulation",
 		"sexual"
 	]
 }
