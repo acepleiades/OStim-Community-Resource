@@ -30,16 +30,17 @@ svg{height:1.25em;width:1.25em;display:inline-block;fill:none;stroke:currentColo
 .symbols,.skip:not(:focus){position:absolute;width:0;height:0;overflow:hidden}
 .skip:focus{position:fixed;top:8px;left:8px;padding:9px 16px;background:var(--paper);z-index:4}
 header{background:#0d1013;border-bottom:1px solid #52402f}
-.bar,.brand,nav,.repo,.actions,.button,.meta,.panel-title,.inline,.code-top,#copy,footer .wrap{display:flex;align-items:center}
+.bar,.brand,nav,.socials,.socials a,.actions,.button,.meta,.panel-title,.inline,.code-top,#copy,footer .wrap{display:flex;align-items:center}
 .bar{min-height:76px;gap:40px}
 .bar a,.button,.inline{text-decoration:none}
 .brand{margin-right:auto;gap:12px;font-size:1.8rem;color:var(--ink);letter-spacing:.05em}
 nav{gap:34px}
-nav a,.repo{color:#e0dcd6;font-size:.91rem;font-weight:520}
+nav a,.socials a{color:#e0dcd6;font-size:.91rem;font-weight:520}
 .bar a:hover,.inline:hover,footer a:hover{color:var(--accent)}
-.repo{gap:9px;border:1px solid #51473f;padding:8px 15px;border-radius:4px}
-.repo svg:last-child,.inline svg{width:15px;height:15px}
-.repo:hover{border-color:#bd8857}
+.socials{gap:10px}
+.socials a{gap:9px;border:1px solid #51473f;padding:8px 15px;border-radius:4px}
+.socials svg:last-child,.inline svg{width:15px;height:15px}
+.socials a:hover{border-color:#bd8857}
 .hero{
   position:relative;isolation:isolate;
   background:#10161d;
@@ -143,6 +144,7 @@ footer a{color:inherit}
   .hero::before{background-position:48% center}
   .hero-content{min-height:500px;padding-block:62px 70px}
   .bar{gap:27px}nav{gap:23px}
+  .socials a{gap:6px;padding-inline:10px}
   .split{gap:40px;padding-block:70px}
   .steps li{grid-template-columns:30px auto;gap:12px}
 }
@@ -155,13 +157,14 @@ footer a{color:inherit}
   .split{grid-template-columns:1fr;gap:35px;width:min(660px,90%);padding-block:60px}
   .notes{width:min(660px,90%)}
   .panel{padding:30px}
-  .bar{gap:18px}nav a,.repo{font-size:.85rem}
+  .bar{gap:14px}nav{gap:14px}nav a,.socials a{font-size:.85rem}
+  .socials svg:last-child{display:none}
 }
 @media(max-width:700px){
   .bar{display:grid;grid-template-columns:1fr auto;padding-top:13px;gap:2px}
   .brand{font-size:1.45rem;gap:9px}
   .brand img{width:30px;height:30px}
-  .repo{font-size:.82rem;padding:6px 10px}
+  .socials a{font-size:.82rem;padding-block:7px}
   nav{grid-row:2;grid-column:1/-1;justify-content:space-between;gap:10px}
   nav a{padding:11px 0 13px;font-size:clamp(.74rem,3.4vw,.92rem)}
   .hero{background-color:#0e1114}
@@ -188,6 +191,8 @@ footer a{color:inherit}
   footer .wrap>a{margin-left:44px}
 }
 @media(max-width:370px){
+  .socials{gap:6px}
+  .socials a{padding-inline:6px}
   .button{flex:auto;min-width:100%}
   .steps li{font-size:.9rem}
   .panel h3{font-size:1.1rem}
